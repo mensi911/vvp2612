@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>История развития генетических алгоритмов</title>
+<style>
+:root{--bg:#fff;--fg:#000;--mut:#555;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--fg:#fff;--mut:#bbb}}
+:root[data-theme="dark"]{--bg:#000;--fg:#fff;--mut:#bbb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 'Times New Roman',Times,serif}
+main{max-width:860px;margin:0 auto;padding:48px 20px}
+h1{font-size:clamp(34px,7vw,60px);line-height:1.1;margin:0 0 16px}
+h2{font-size:30px;margin:56px 0 16px;padding-bottom:8px;border-bottom:3px solid var(--fg)}
+.lead{font-size:22px;color:var(--mut)}
+ol,ul{padding-left:24px}li{margin:6px 0}
+.tl{border-left:3px solid var(--fg);padding-left:20px}
+.tl div{margin:0 0 18px}.tl b{display:block;font-size:20px}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{border:2px solid var(--fg);padding:8px 12px;text-align:left}
+th{background:var(--fg);color:var(--bg)}
+.src{font-size:15px;color:var(--mut)}
+footer{margin-top:56px;font-size:14px;color:var(--mut)}
+</style>
+</head>
+<body>
+<main>
+<h1>История развития генетических алгоритмов</h1>
+<p class="lead">От теории Дарвина и первых моделей эволюции на ЭВМ до современных гибридных и нейроэволюционных методов.</p>
+
+<h2>Цель работы</h2>
+<p>Проследить историю возникновения и развития генетических алгоритмов и выделить ключевые этапы, идеи и авторов.</p>
+
+<h2>Задачи исследования</h2>
+<ol>
+<li>Изучить научные предпосылки: эволюционную теорию, генетику, кибернетику.</li>
+<li>Описать ранние модели эволюции на ЭВМ (1950–1960-е).</li>
+<li>Рассмотреть вклад Дж. Холланда и формирование классического алгоритма.</li>
+<li>Проанализировать развитие направления в 1980–1990-е годы.</li>
+<li>Выделить современное состояние и области применения.</li>
+</ol>
+
+<h2>Основное содержание</h2>
+<div class="tl">
+<div><b>1859–1948 · Предпосылки</b>Дарвин, Мендель, Винер: естественный отбор, наследственность, адаптивные системы.</div>
+<div><b>1950–1960-е · Первые модели</b>Фрейзер, Бремерманн, Фридберг; эволюционные стратегии (Рехенберг, Швефель) и эволюционное программирование (Фогель).</div>
+<div><b>1975 · Классический алгоритм</b>Монография Дж. Холланда, теорема схем; тестовые функции К. Де Йонга.</div>
+<div><b>1980-е · Популяризация</b>Первая конференция ICGA (1985), книга Д. Голдберга (1989).</div>
+<div><b>1990-е · Расширения</b>Генетическое программирование (Коза, 1992), NSGA и NSGA-II, меметические алгоритмы.</div>
+<div><b>2000-е — н. в. · Современность</b>CMA-ES, NEAT, гибридные и параллельные реализации.</div>
+</div>
+
+<h2>Операторы алгоритма</h2>
+<div class="wrap"><table>
+<tr><th>Этап</th><th>Назначение</th></tr>
+<tr><td>Инициализация</td><td>Случайная начальная популяция</td></tr>
+<tr><td>Селекция</td><td>Отбор более приспособленных особей</td></tr>
+<tr><td>Кроссовер</td><td>Обмен частями хромосом</td></tr>
+<tr><td>Мутация</td><td>Случайное изменение генов</td></tr>
+</table></div>
+
+<h2>Заключение</h2>
+<p>Генетические алгоритмы выросли из биологических идей и моделей 1950-х. Холланд (1975) сформировал классический алгоритм, Голдберг (1989) сделал его широко известным, а с 1990-х метод развивается в сторону генетического программирования, многокритериальных и гибридных подходов.</p>
+
+<h2>Источники</h2>
+<ul class="src">
+<li>Holland J. H. Adaptation in natural and artificial systems. – Ann Arbor: University of Michigan Press, 1975.</li>
+<li>Goldberg D. E. Genetic algorithms in search, optimization and machine learning. – Reading, MA: Addison-Wesley, 1989.</li>
+<li>Koza J. R. Genetic programming. – Cambridge, MA: MIT Press, 1992.</li>
+<li>Гладков Л. А., Курейчик В. В., Курейчик В. М. Генетические алгоритмы. – 2-е изд. – М.: Физматлит, 2006.</li>
+<li>Полный список (14 источников) — в презентации.</li>
+</ul>
+<footer>[ФИО автора] · [Группа, вуз] · 2026</footer>
+</main>
+</body>
+</html>
